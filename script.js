@@ -1,109 +1,102 @@
 (() => {
   const educationEntries = [
     {
-      title: "B.S. in Computer Science",
-      institution: "Universidad Politecnica de Madrid",
-      period: "2018-2022",
-      location: "Madrid, Spain",
-      summary: "Specialized in software engineering, distributed systems, and data visualization.",
+      title: "B.Sc. in Computer Science",
+      institution: "Universidad Publica de Navarra",
+      period: "Sep 2022 - Present",
+      location: "Pamplona, Spain",
+      summary: "Final-year student focused on artificial intelligence and emerging technologies within a 240 ECTS curriculum.",
       achievements: [
-        "Graduated in the top 10 percent with a research thesis on real time collaboration tools.",
-        "Led the student developer club delivering a campus attendance application adopted by 5,000+ users."
+        "Shaping the final degree project around integrating applied machine learning into a partner company's workflow.",
+        "Advanced coursework across machine learning, data wrangling, visualization, and natural language processing."
       ],
       extras: [
-        { label: "Key courses", value: "Advanced algorithms, cloud architectures, product design studio." },
-        { label: "Thesis", value: "Designed a multiplayer design system editor powered by CRDTs." }
+        { label: "EQF level", value: "Level 6 bachelor degree" },
+        { label: "Credits", value: "240 ECTS" }
       ]
     },
     {
-      title: "Erasmus Exchange in Human-Computer Interaction",
-      institution: "Technical University of Munich",
-      period: "Spring 2021",
-      location: "Munich, Germany",
-      summary: "Immersive semester focused on tangible interfaces and user research.",
-      achievements: [
-        "Shipped a tangible prototype for museum storytelling featured during the semester showcase.",
-        "Collaborated with an international team applying design sprints and rapid prototyping."
-      ],
-      extras: [
-        { label: "Focus", value: "Interactive media, user testing, augmented reality toolkits." },
-        { label: "Takeaway", value: "Improved cross-cultural collaboration and workshop facilitation skills." }
-      ]
-    },
-    {
-      title: "Product Engineering Nanodegree",
-      institution: "Udacity",
-      period: "2023",
+      title: "Deep Learning Specialization",
+      institution: "Coursera / DeepLearning.AI",
+      period: "2024",
       location: "Remote",
-      summary: "Six-month mentorship program oriented around building full-stack side projects.",
+      summary: "Multi-course program covering convolutional, recurrent, and transformer architectures with TensorFlow.",
       achievements: [
-        "Designed a design system starter kit reused across four personal products.",
-        "Automated CI/CD workflows with accessibility and performance gates, cutting deployment time by 25 percent."
+        "Implemented CNN, RNN, and transformer models to tackle computer vision and NLP assignments.",
+        "Applied regularization, hyperparameter tuning, and error analysis practices to deliver reliable models."
       ],
       extras: [
-        { label: "Stack", value: "React, TypeScript, Node.js, Playwright, GitHub Actions." },
-        { label: "Mentorship", value: "Coached a cohort of eight peers on testing culture and delivery habits." }
+        { label: "Focus", value: "CNNs, RNNs, transformers, project guidance, regularization, object detection" },
+        { label: "Credential", value: "coursera.org/specializations/deep-learning" }
+      ]
+    },
+    {
+      title: "Machine Learning Learning Plan (MLAC01)",
+      institution: "Amazon Web Services Skill Builder",
+      period: "2024",
+      location: "Remote",
+      summary: "Self-paced training exploring the AWS machine learning stack from data preparation to deployment.",
+      achievements: [
+        "Built end-to-end experiments on SageMaker covering data labeling, training, and model hosting.",
+        "Reviewed responsible AI concepts and monitoring tactics to maintain models in production."
+      ],
+      extras: [
+        { label: "Credential", value: "explore.skillbuilder.aws/learn/learning-plans/28/machine-learning-learning-plan" },
+        { label: "Topics", value: "SageMaker pipelines, model evaluation, MLOps fundamentals" }
       ]
     }
   ];
 
   const projectEntries = [
     {
-      title: "Journey Atlas",
+      title: "Structured ML Pipeline",
       period: "2024",
-      summary: "Responsive travel planning companion that aggregates destinations, budgets, and weather insights.",
-      impact: "200+ active users with a 40 percent return rate after the redesign sprint.",
+      summary: "Designed a reproducible scikit-learn workflow to clean, transform, and model tabular datasets.",
+      impact: "Delivered a feature analysis toolkit that improved model stability on messy real-world inputs.",
       achievements: [
-        "Crafted a drag-and-drop itinerary builder with offline persistence through IndexedDB.",
-        "Integrated third-party APIs with resilient fallbacks to keep the experience responsive on slow networks.",
-        "Implemented automated Lighthouse checks lifting the performance score from 62 to 93."
+        "Automated detection and treatment of outliers and missing values with configurable preprocessing steps.",
+        "Engineered feature selection routines and cross-validation loops to surface the most predictive signals.",
+        "Packaged the pipeline for rapid experimentation and reporting to project stakeholders."
       ],
-      tags: ["web", "react", "ui"],
-      links: [
-        { label: "Live demo", url: "https://journey-atlas.example.com" },
-        { label: "Case study", url: "https://medium.com/@alvaro/journey-atlas" }
-      ],
+      tags: ["machine-learning", "python", "scikit-learn"],
+      links: [],
       extras: [
-        { label: "Role", value: "Product designer and full stack engineer." },
-        { label: "Stack", value: "React, Zustand, Tailwind, Cloudflare Workers." }
+        { label: "Role", value: "Independent data science project" },
+        { label: "Tools", value: "Python, scikit-learn, pandas, matplotlib" }
       ]
     },
     {
-      title: "Sensorium",
-      period: "2023",
-      summary: "Real-time dashboard translating IoT sensor data into sustainability insights for small offices.",
-      impact: "Helped cut energy usage by 18 percent during the pilot thanks to alert driven interventions.",
+      title: "LiDAR Deep Learning Experiments",
+      period: "2025",
+      summary: "Explored convolutional neural networks for LiDAR imagery classification using transfer learning and custom models.",
+      impact: "Defined training, validation, and fine-tuning routines that elevated accuracy while keeping inference efficient.",
       achievements: [
-        "Designed a modular data pipeline and visual alerting system using WebSockets and D3.js.",
-        "Implemented a rules engine to surface anomalies and recommendations from time series data.",
-        "Developed exportable analytics packs in PDF and CSV for stakeholder reporting."
+        "Adapted ImageNet pre-trained backbones to accelerate convergence on sparse LiDAR datasets.",
+        "Trained bespoke CNN architectures from scratch to benchmark against transfer learning baselines.",
+        "Documented evaluation playbooks covering data augmentation, metrics tracking, and model selection."
       ],
-      tags: ["data", "visualization", "node"],
-      links: [
-        { label: "GitHub", url: "https://github.com/illa402/sensorium" }
-      ],
+      tags: ["deep-learning", "computer-vision", "pytorch"],
+      links: [],
       extras: [
-        { label: "Stack", value: "Node.js, PostgreSQL, D3.js, WebSocket." },
-        { label: "Challenge", value: "Balanced live updates with battery constraints on edge devices." }
+        { label: "Role", value: "Research-driven personal project" },
+        { label: "Tools", value: "PyTorch, torchvision, NumPy" }
       ]
     },
     {
-      title: "StoryForge",
-      period: "2022",
-      summary: "Narrative prototyping toolkit helping UX teams co-create interactive storyboards with stakeholders.",
-      impact: "Adopted by six design teams, accelerating narrative prototyping cycles by roughly 30 percent.",
+      title: "AI Fundamentals Tutoring Program",
+      period: "2025 - Present",
+      summary: "Designing and teaching an introductory AI curriculum for students aged 12-15.",
+      impact: "Helped learners complete hands-on Python projects and understand responsible AI concepts.",
       achievements: [
-        "Built collaborative editing with operational transformation to support multi-user sessions.",
-        "Scripted guided facilitation modes that adapt to remote and in-person workshops.",
-        "Recorded analytics funnels to surface engagement drop-offs and inform content tweaks."
+        "Authored lesson plans that blend Python basics with core machine learning ideas.",
+        "Mentored small groups through exercises on data exploration, simple models, and evaluation.",
+        "Collected feedback from students and staff to iterate on the curriculum and engagement format."
       ],
-      tags: ["product", "collaboration", "design"],
-      links: [
-        { label: "Playground", url: "https://storyforge.example.com" }
-      ],
+      tags: ["education", "ai", "python"],
+      links: [],
       extras: [
-        { label: "Stack", value: "SvelteKit, Firebase, WebRTC." },
-        { label: "Highlight", value: "Hosted 15+ workshops blending physical and digital storyboards." }
+        { label: "Context", value: "Algorithmics tutoring initiative" },
+        { label: "Focus", value: "Project-based learning, collaboration, communication" }
       ]
     }
   ];
