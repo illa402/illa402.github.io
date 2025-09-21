@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Interactive curriculum vitae for Alvaro Illa">
+  <title>Interactive CV | Alvaro Illa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="page">
+    <header class="hero" id="top">
+      <div class="hero__badge">Interactive CV</div>
+      <h1 class="hero__title">Alvaro Illa</h1>
+      <p class="hero__subtitle">Software engineer focused on crafting human centered experiences and performant web products.</p>
+      <ul class="hero__meta">
+        <li><a href="mailto:alvaro@example.com">alvaro@example.com</a></li>
+        <li><a href="https://github.com/illa402" target="_blank" rel="noopener">github.com/illa402</a></li>
+        <li>Based in Madrid, Spain</li>
+      </ul>
+      <nav class="hero__actions" aria-label="Navigate to sections">
+        <button data-target="education" class="action action--primary">Education</button>
+        <button data-target="projects" class="action action--secondary">Projects</button>
+        <button data-theme-toggle class="action action--ghost" title="Toggle light or dark theme">Toggle theme</button>
+      </nav>
+    </header>
+    <main class="content">
+      <section id="education" class="section">
+        <div class="section__header">
+          <h2>Education</h2>
+          <p>Timeline of formal studies and self directed learning milestones.</p>
+        </div>
+        <div class="timeline" data-education-list></div>
+      </section>
+      <section id="projects" class="section">
+        <div class="section__header">
+          <h2>Personal Projects</h2>
+          <p>Hands on explorations that highlight problem solving and product sense.</p>
+        </div>
+        <div class="filter-bar" data-filter-bar></div>
+        <div class="card-grid" data-project-list></div>
+      </section>
+    </main>
+    <footer class="footer">
+      <p>Built with care. Update the data in <code>script.js</code> to keep this CV current.</p>
+      <button class="footer__to-top" data-target="top">Back to top</button>
+    </footer>
+  </div>
+</body>
+</html>
